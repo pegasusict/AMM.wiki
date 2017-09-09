@@ -1,6 +1,7 @@
 # Welcome to the Audiophiles' Music Manager wiki!
 
-I'm still in the process of learning a lot about git(hub), Python and much more so suggestions and constructive critique is welcomed with open arms!
+I've just started learning git(hub), Python and UML so suggestions and useful critique is grately appreciated!
+My aim is to reply to any questions/suggestions etc within a week.
 
 ***
 ## About:
