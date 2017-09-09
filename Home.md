@@ -8,7 +8,7 @@ My aim is to reply to any questions/suggestions etc within a week.
 ### Audiophiles' Music Manager V0.0.0 pre-Alpha
 (c) 2017 Mattijs Snepvangers - pegasus-ict[at]gmail.com
 ***
-A Suite that can REALLY manage ALL aspects of a digital Music Collection of ANY size
+A Suite that can REALLY manage ALL aspects of a digital Music Collection of ANY size (my collection consists of nearly 500k songs...)
 ***
 ### REQUIREMENTS:
 * Python 3.x
@@ -32,10 +32,11 @@ A Suite that can REALLY manage ALL aspects of a digital Music Collection of ANY 
 6. Insert Tags in Files, Rename & Move Files to target dir structure
 7. GUI
 8. AJAX Interface & Android Client
+9. DLNA media server, MPD/Audacious integration(?)
+
 ***
-### Future Milestones: 
+### Future ideas: 
 * Acoustic Optimisation
-* DLNA media server, MPD/Audacious integration(?)
 * Automagic searching & downloading of missing songs
 ***
 
