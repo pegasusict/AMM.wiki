@@ -1,7 +1,8 @@
 # Welcome to the Audiophiles' Music Manager wiki!
 
 I've just started learning git(hub), Python and UML so suggestions and useful critique is grately appreciated!
-My aim is to reply to any questions/suggestions etc within a week.
+My aim is to reply to any questions/suggestions etc within a week at most (excluding holidays).
+All functionality described on this page is subject to change (usually I will not remove planned functionality unless replaced by something better) and may not be available in the early releases but wil be integrated eventually as this project is basically my lifes' work
 
 ***
 ## Audiophiles' Music Manager V0.0.0 pre-Alpha
@@ -12,6 +13,9 @@ A Suite that can REALLY manage ALL aspects of a digital Music Collection of ANY 
 ### REQUIREMENTS:
 * Python 3.x
 * Lame codec
+* dialog
+* MySQL Server (will be required in early releases, later it will be made optional for small collections (maybe even use SQLite for collections up to 50.000, still under debate)
+### RECCOMENDED (when used on collections over 10k songs
 * MySQL Server (preferably local socket connection due to large volume of data)
 ### Included Python Packages:
 Nothing yet...
